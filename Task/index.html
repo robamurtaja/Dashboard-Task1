@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Dashboard</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Dashboard</h2>
+  <button id="addUserBtn" class="primary-btn">Add User</button>
+</header>
+
+<div id="layout">
+  <aside>
+    <h3>Sidebar</h3>
+    <ul>
+      <li>Home</li>
+      <li>Users</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <main>
+    <div class="cards">
+      <div class="card">Users: 120</div>
+      <div class="card">Sales: $5300</div>
+      <div class="card">Orders: 98</div>
+    </div>
+
+    <h3>Users Table</h3>
+
+    <table id="userTable">
+      <tr><th>#</th><th>Name</th></tr>
+      <tr><td>1</td><td>Roba</td></tr>
+      <tr><td>2</td><td>Rana</td></tr>
+      <tr><td>3</td><td>Hadi</td></tr>
+      <tr><td>4</td><td>Salma</td></tr>
+      <tr><td>5</td><td>Lina</td></tr>
+    </table>
+  </main>
+</div>
+
+<!-- Modal -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <h3>Add User</h3>
+    <input type="text" id="usernameInput" placeholder="User Name" />
+    <button class="save-btn" id="saveUser">Save</button>
+    <button class="close-btn" id="closeModal">Close</button>
+  </div>
+</div>
+
+<!-- JS File -->
+<script src="script.js"></script>
+
+</body>
+</html>
